@@ -1,6 +1,6 @@
 # UI/UX Design Skills
 
-Modular,compliant skills for designing, building, and reviewing **websites, hero sections, footers, frontend UI, and 60 fps web animations** — without generic AI templates.
+Modular, `agentskills.io`-compliant skills (`v1.6.0`) for designing, building, and reviewing **websites, hero sections, footers, frontend UI, components, depth/3D effects, and 60 fps web animations** — without generic AI templates.
 
 Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo Code, Kilo Code, OpenCode, Gemini CLI, and any `SKILL.md`-compatible agent.
 
@@ -25,16 +25,27 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 ## Shared references
 
 - [`references/design-concepts.md`](references/design-concepts.md) — visual archetypes, low-token open-web research guide, anti-AI-slop gate, option format.
-- [`references/design-tokens.md`](references/design-tokens.md) — contrast floors, hit targets, 4 px spacing, fluid type, breakpoints, UX laws & optical craft (Fitts, Hick, Doherty, tabular nums, concentric radius, balanced headlines).
-- [`references/components-spec.md`](references/components-spec.md) — buttons, cards, forms, autofocus, modals/dialogs, popovers, toasts, tooltips.
-- [`references/navigation-spec.md`](references/navigation-spec.md) — navbar, sidebar, bottom bar, z-index layers, safe areas, container queries.
+- [`references/design-tokens.md`](references/design-tokens.md) — contrast floors, hit targets, 4 px spacing, fluid type, breakpoints, UX laws (Fitts, Hick, Doherty), and optical craft (tabular nums, slashed zeros, concentric radius, same-hue ramps, eased gradients, fewer alignment lines, tinted shadows, no thin small text, hanging quotes, reuse existing design system).
+- [`references/components-spec.md`](references/components-spec.md) — buttons (one line, keep focus ring), cards, forms, autofocus, modals/dialogs, popovers, toasts, tooltips.
+- [`references/navigation-spec.md`](references/navigation-spec.md) — navbar, sidebar, bottom bar, z-index layers, safe areas, container queries, zero sideways scroll, `100svh` full-screen heroes.
 - [`references/visual-depth-3d.md`](references/visual-depth-3d.md) — light/dark elevation, blur/glow caps, grain/blend isolation, CSS 3D & WebGL/Three.js budgets.
-- [`references/motion-principles.md`](references/motion-principles.md) — GPU-safe properties, easing/duration table, `prefers-reduced-motion` baseline.
-- [`references/scroll-page-motion.md`](references/scroll-page-motion.md) — scroll-driven animations, View Transitions, popup motion, mouse/cursor interactions, CWV (LCP/INP/CLS).
+- [`references/motion-principles.md`](references/motion-principles.md) — GPU-safe properties, easing/duration table (`≤ 250 ms` dropdowns, shorter exits, popovers from `0.95`, no everyday bounce), 24+ fps floor, group-fade overlaps, `prefers-reduced-motion`.
+- [`references/scroll-page-motion.md`](references/scroll-page-motion.md) — scroll-driven animations, View Transitions, popup motion, mouse/cursor interactions, CWV (LCP/INP/CLS), meta tags + preview image (`og:image`, `twitter:card`).
 - [`references/micro-interactions.md`](references/micro-interactions.md) — 41 micro-interaction specs and reduced-motion guardrails.
 - [`references/perceived-perf.md`](references/perceived-perf.md) — 11 perceived-performance and reliability patterns.
-- [`references/ux-clarity.md`](references/ux-clarity.md) — 11 clarity and conversion rules.
+- [`references/ux-clarity.md`](references/ux-clarity.md) — 11 clarity and conversion rules (including urgency in words).
 - [`references/showcase-heroes.md`](references/showcase-heroes.md) — 19 showcase hero concepts with DPR and fallback budgets.
+
+## Structure
+
+```text
+UI-UX-Design-Skills/
+├── SKILL.md                  # Umbrella router (ui-ux-design-skills v1.6.0)
+├── skills/                   # 12 standalone agentskills.io subskills
+├── references/               # 11 on-demand spec & pattern catalogs
+├── scripts/                  # check-refs.mjs & contrast.mjs (+ unit tests)
+└── evals/                    # 12 evaluation prompts (one per subskill)
+```
 
 ## Install
 
@@ -46,6 +57,7 @@ mkdir -p ~/.agents/skills
 cp -R UI-UX-Design-Skills ~/.agents/skills/ui-ux-design-skills
 
 # Optional: expose individual subskills directly via symlink (keeps ../../ paths valid)
+# Tip: link only the subskills you use if you want minimal per-turn description overhead.
 ln -s "$PWD"/UI-UX-Design-Skills/skills/* ~/.agents/skills/
 ```
 
