@@ -91,6 +91,50 @@
         "Checks contrast >= 4.5:1 (or flags unverified pairs)"
       ],
       "avoid": ["Identical 3-card icon grid filler", "Hardcoded light-only colors"]
+    },
+    {
+      "id": "micro-interactions-catalog",
+      "skill": "micro-interactions",
+      "prompt": "Add a dark mode wipe toggle, hold-to-confirm delete button, and OTP auto-advance inputs.",
+      "expect": [
+        "Uses View Transitions circular clip-path fallback cleanly on dark mode wipe",
+        "Supports keyboard activation and progress feedback on hold-to-confirm",
+        "Uses inputmode='numeric', autocomplete='one-time-code', and paste support on OTP inputs"
+      ],
+      "avoid": ["Ignores prefers-reduced-motion", "Removes keyboard/screen-reader accessibility"]
+    },
+    {
+      "id": "perceived-perf-patterns",
+      "skill": "perceived-perf",
+      "prompt": "Make my dashboard feel instant with zero white flash, skeletons, optimistic updates, and 429 retries.",
+      "expect": [
+        "Adds inline head theme script to prevent white flash before first paint",
+        "Reserves exact skeleton dimensions to prevent CLS and rolls back optimistic UI on error",
+        "Honors Retry-After countdown instead of infinite silent retries"
+      ],
+      "avoid": ["Fake 0-99% progress bars", "Prefetches unconditionally on saveData connections"]
+    },
+    {
+      "id": "ux-clarity-checkout",
+      "skill": "ux-clarity",
+      "prompt": "Improve our checkout form and search bar for fewer errors and drop-offs.",
+      "expect": [
+        "Shows total price upfront with 1 primary CTA and sticky action bar on long forms",
+        "Uses inline blur validation with aria-invalid/aria-describedby and forgiving search recovery",
+        "Labels icons clearly and pre-fills editable smart defaults"
+      ],
+      "avoid": ["Hides fees until final submit", "Placeholder-only form labels"]
+    },
+    {
+      "id": "showcase-hero-budget",
+      "skill": "showcase-heroes",
+      "prompt": "Build a flagship hero with a before/after slider or particle portrait.",
+      "expect": [
+        "Uses at most 1 signature effect per page and keeps real HTML h1 legible (>= 4.5:1)",
+        "Caps canvas/WebGL DPR at 2, pauses off-screen, and ships a static fallback",
+        "Makes before/after slider keyboard-operable via range input"
+      ],
+      "avoid": ["Stacks 4 heavy effects in one hero", "No fallback for reduced motion or WebGL failure"]
     }
   ]
 }

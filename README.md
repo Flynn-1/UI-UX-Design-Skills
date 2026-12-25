@@ -16,6 +16,10 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 | [`navigation-layout`](skills/navigation-layout/SKILL.md) | Navbar, sidebar, bottom bar, placement grids, z-index, screen optimizer |
 | [`visual-effects-3d`](skills/visual-effects-3d/SKILL.md) | Depth, shadows, blur, glow, texture, blend modes, graphics & 3D/WebGL budgets |
 | [`web-animation`](skills/web-animation/SKILL.md) | Composite-only 60 fps motion, scroll reveals, popups, View Transitions, cursor effects |
+| [`micro-interactions`](skills/micro-interactions/SKILL.md) | 29 signature micro-interactions (dark mode wipe, odometer, drag, OTP, magnetic, etc.) |
+| [`perceived-perf`](skills/perceived-perf/SKILL.md) | 11 instant-feel patterns (skeleton handoff, prefetch, optimistic UI, no white flash, retry) |
+| [`ux-clarity`](skills/ux-clarity/SKILL.md) | 10 usability/conversion rules (1 CTA, upfront price, inline validation, forgiving search) |
+| [`showcase-heroes`](skills/showcase-heroes/SKILL.md) | 9 flagship hero concepts (exploded view, before/after, liquid, particle, split-flap) |
 | [`frontend-ui`](skills/frontend-ui/SKILL.md) | Layout grids, fluid type, tokens, states, dark mode, anti-slop checks |
 
 ## Shared references
@@ -27,6 +31,10 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 - [`references/visual-depth-3d.md`](references/visual-depth-3d.md) — light/dark elevation, blur/glow caps, grain/blend isolation, CSS 3D & WebGL/Three.js budgets.
 - [`references/motion-principles.md`](references/motion-principles.md) — GPU-safe properties, easing/duration table, `prefers-reduced-motion` baseline.
 - [`references/scroll-page-motion.md`](references/scroll-page-motion.md) — scroll-driven animations, View Transitions, popup motion, mouse/cursor interactions, CWV (LCP/INP/CLS).
+- [`references/micro-interactions.md`](references/micro-interactions.md) — 29 micro-interaction specs and reduced-motion guardrails.
+- [`references/perceived-perf.md`](references/perceived-perf.md) — 11 perceived-performance and reliability patterns.
+- [`references/ux-clarity.md`](references/ux-clarity.md) — 10 clarity and conversion rules.
+- [`references/showcase-heroes.md`](references/showcase-heroes.md) — 9 showcase hero concepts with DPR and fallback budgets.
 
 ## Install
 
@@ -55,7 +63,7 @@ node scripts/contrast.mjs --fg "#111827" --bg "#ffffff"
 
 - `scripts/contrast.mjs` — zero-dependency WCAG contrast checker for any hex color pair.
 - `scripts/check-refs.mjs` — validates paths, `agentskills.io` frontmatter, and `evals/cases.json`.
-- `evals/cases.json` — 8 evaluation prompts (one per subskill).
+- `evals/cases.json` — 12 evaluation prompts (one per subskill).
 
 ## Developer
 

@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with any Agent Skills loader; Node.js 18+ optional for scripts/.
 metadata:
   author: Flynn-1
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # UI/UX Design Skills
@@ -23,6 +23,10 @@ Umbrella router for building distinctive, accessible, fast websites and frontend
 | Navbar, sidebar, bottom bar, placement, z-index, screen optimizer | `skills/navigation-layout/SKILL.md` + `references/navigation-spec.md` |
 | Shadows, depth, blur, glow, texture, blend modes, graphics, 3D/WebGL | `skills/visual-effects-3d/SKILL.md` + `references/visual-depth-3d.md` |
 | Animations, scroll reveals, popups, page transitions, cursor/mouse motion | `skills/web-animation/SKILL.md` + `references/motion-principles.md` + `references/scroll-page-motion.md` |
+| Micro-interactions (dark mode wipe, odometer, drag, hold-to-confirm, OTP, etc.) | `skills/micro-interactions/SKILL.md` + `references/micro-interactions.md` |
+| Perceived perf (skeleton, prefetch, optimistic UI, no white flash, streaming, retry) | `skills/perceived-perf/SKILL.md` + `references/perceived-perf.md` |
+| UX clarity (sticky bar, 1 CTA, upfront price, forgiving search, validation, defaults) | `skills/ux-clarity/SKILL.md` + `references/ux-clarity.md` |
+| Showcase hero effects (exploded view, before/after, liquid, particle, split-flap) | `skills/showcase-heroes/SKILL.md` + `references/showcase-heroes.md` |
 | Full frontend layout, cards, typography, responsive UI | `skills/frontend-ui/SKILL.md` + `references/design-tokens.md` |
 
 ## Shared non-negotiables
