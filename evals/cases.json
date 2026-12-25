@@ -2,6 +2,20 @@
   "version": 1,
   "cases": [
     {
+      "id": "design-direction-options",
+      "skill": "design-direction",
+      "prompt": "I'm building a new climate-data web app and don't know what UI style or layout to use. Give me options.",
+      "expect": [
+        "Researches domain/UI references if uncertain without copying another brand verbatim",
+        "Presents 2-3 genuinely distinct design directions (name, mood, layout flow, palette+type, signature detail, trade-off)",
+        "Runs the anti-slop gate so directions fit climate data specifically and lets the user choose before building"
+      ],
+      "avoid": [
+        "Defaults to a single purple-gradient dark SaaS template",
+        "Builds immediately without offering direction choices"
+      ]
+    },
+    {
       "id": "hero-above-the-fold",
       "skill": "hero-section",
       "prompt": "Build a landing page hero for a developer analytics SaaS.",

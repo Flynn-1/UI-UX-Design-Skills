@@ -9,6 +9,7 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 | Skill | Focus |
 | --- | --- |
 | [`ui-ux-design-skills`](SKILL.md) | Umbrella router + shared UI/UX, accessibility, and QA rules |
+| [`design-direction`](skills/design-direction/SKILL.md) | Senior designer workflow: web research, 2–3 distinct options, anti-slop concepts |
 | [`hero-section`](skills/hero-section/SKILL.md) | Above-the-fold layout, headline hierarchy, CTAs, LCP media, mobile stack |
 | [`footer-design`](skills/footer-design/SKILL.md) | Semantic footer landmark, link columns, newsletter/CTA, legal bar, contrast |
 | [`ui-components`](skills/ui-components/SKILL.md) | Buttons, cards, forms, autofocus, modals/dialogs, popovers, drawers, toasts |
@@ -19,6 +20,7 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 
 ## Shared references
 
+- [`references/design-concepts.md`](references/design-concepts.md) — visual archetypes, low-token open-web research guide, anti-AI-slop gate, option format.
 - [`references/design-tokens.md`](references/design-tokens.md) — contrast floors, hit targets, 4 px spacing scale, fluid type scale, breakpoints.
 - [`references/components-spec.md`](references/components-spec.md) — buttons, cards, forms, autofocus, modals/dialogs, popovers, toasts, tooltips.
 - [`references/navigation-spec.md`](references/navigation-spec.md) — navbar, sidebar, bottom bar, z-index layers, safe areas, container queries.
@@ -53,7 +55,7 @@ node scripts/contrast.mjs --fg "#111827" --bg "#ffffff"
 
 - `scripts/contrast.mjs` — zero-dependency WCAG contrast checker for any hex color pair.
 - `scripts/check-refs.mjs` — validates paths, `agentskills.io` frontmatter, and `evals/cases.json`.
-- `evals/cases.json` — 7 evaluation prompts (one per subskill).
+- `evals/cases.json` — 8 evaluation prompts (one per subskill).
 
 ## Developer
 

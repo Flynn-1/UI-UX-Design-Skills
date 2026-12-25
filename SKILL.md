@@ -1,11 +1,11 @@
 ---
 name: ui-ux-design-skills
-description: Designs, builds, and reviews modern web UI/UX — hero sections, footers, buttons, cards, forms, popups, navbars, sidebars, bottom bars, depth/shadows, blur/glow, textures, blend modes, 3D rendering, scroll/page/cursor animations, and screen optimization (CWV). Use when designing, building, or auditing websites, landing pages, frontend components, motion, or visual effects.
+description: Designs, builds, and reviews modern web UI/UX — design direction (multiple options, open-web research, anti-slop concepts), hero sections, footers, buttons, cards, forms, popups, navbars, sidebars, bottom bars, depth/shadows, blur/glow, textures, blend modes, 3D rendering, scroll/page/cursor animations, and screen optimization (CWV). Use when designing, exploring concepts, building, or auditing websites, landing pages, frontend components, motion, or visual effects.
 license: MIT
 compatibility: Works with any Agent Skills loader; Node.js 18+ optional for scripts/.
 metadata:
   author: Flynn-1
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # UI/UX Design Skills
@@ -16,6 +16,7 @@ Umbrella router for building distinctive, accessible, fast websites and frontend
 
 | Task | Load |
 | --- | --- |
+| New site/redesign, concept options, unsure what style fits | `skills/design-direction/SKILL.md` + `references/design-concepts.md` |
 | Hero section (headline, CTA, media, above-the-fold) | `skills/hero-section/SKILL.md` |
 | Footer (columns, links, newsletter, legal, mobile stack) | `skills/footer-design/SKILL.md` |
 | Buttons, cards, forms, autofocus, modals/popups, toasts | `skills/ui-components/SKILL.md` + `references/components-spec.md` |
