@@ -1,10 +1,10 @@
 ---
 name: micro-interactions
-description: Implements and reviews 41 signature UI micro-interactions — dark mode wipe, odometer, text decode, drag lift, avatar fan-out, toast stack, swipe actions, checkmark draw, carousel depth, delete collapse, toggle squash, hold to confirm, magnetic button, pill glide, button-to-progress, origin-aware menu/popover, search expand, velocity tilt, liquid heart, filter reflow, spotlight border, bottom sheet spring, floating label, sticky header shrink, accordion glide, badge pop, scroll stagger, OTP auto-advance, underline sweep, pulse to confirm, expand same element, icon crossfade blur, rubberband edge, mask reveal, stage focus, row stagger, masked scroll edges, tactile buttons, live cursor, and freeze peer. Use when adding or polishing interactive UI details.
+description: Implements and reviews 41 UI micro-interactions — button/toggle feedback, theme wipes, odometers, text decode, drags, swipes, toast stacks, popovers, accordions, OTP inputs, scroll staggers, live cursors, and focus staging. Use when polishing interactive UI details.
 license: MIT
 metadata:
   author: Flynn-1
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Micro-Interactions

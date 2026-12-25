@@ -1,10 +1,10 @@
 ---
 name: showcase-heroes
-description: Designs and implements 19 signature high-impact hero concepts — exploded view, before/after hero, liquid distortion, particle portrait, magnetic type, spotlight reveal, gravity headline, split-flap headline, dither explosion, orbit ring, pixel melt, blow away, pulse zoom, day dial, predict keys, word punch, neon trace, time slice, and ghost trail — with strict DPR, fallback, and accessibility budgets. Use when crafting a memorable flagship hero centerpiece.
+description: Designs and builds 19 signature hero effects — exploded view, before/after slider, liquid distortion, particle portrait, magnetic type, spotlight reveal, split-flap, orbit ring, pixel melt, day dial, neon trace, and ghost trail — with strict DPR and fallback budgets. Use for flagship heroes.
 license: MIT
 metadata:
   author: Flynn-1
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Showcase Heroes
