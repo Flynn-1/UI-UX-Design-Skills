@@ -11,13 +11,20 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 | [`ui-ux-design-skills`](SKILL.md) | Umbrella router + shared UI/UX, accessibility, and QA rules |
 | [`hero-section`](skills/hero-section/SKILL.md) | Above-the-fold layout, headline hierarchy, CTAs, LCP media, mobile stack |
 | [`footer-design`](skills/footer-design/SKILL.md) | Semantic footer landmark, link columns, newsletter/CTA, legal bar, contrast |
-| [`web-animation`](skills/web-animation/SKILL.md) | Composite-only 60 fps motion, curves, durations, reduced-motion fallbacks |
+| [`ui-components`](skills/ui-components/SKILL.md) | Buttons, cards, forms, autofocus, modals/dialogs, popovers, drawers, toasts |
+| [`navigation-layout`](skills/navigation-layout/SKILL.md) | Navbar, sidebar, bottom bar, placement grids, z-index, screen optimizer |
+| [`visual-effects-3d`](skills/visual-effects-3d/SKILL.md) | Depth, shadows, blur, glow, texture, blend modes, graphics & 3D/WebGL budgets |
+| [`web-animation`](skills/web-animation/SKILL.md) | Composite-only 60 fps motion, scroll reveals, popups, View Transitions, cursor effects |
 | [`frontend-ui`](skills/frontend-ui/SKILL.md) | Layout grids, fluid type, tokens, states, dark mode, anti-slop checks |
 
 ## Shared references
 
 - [`references/design-tokens.md`](references/design-tokens.md) — contrast floors, hit targets, 4 px spacing scale, fluid type scale, breakpoints.
+- [`references/components-spec.md`](references/components-spec.md) — buttons, cards, forms, autofocus, modals/dialogs, popovers, toasts, tooltips.
+- [`references/navigation-spec.md`](references/navigation-spec.md) — navbar, sidebar, bottom bar, z-index layers, safe areas, container queries.
+- [`references/visual-depth-3d.md`](references/visual-depth-3d.md) — light/dark elevation, blur/glow caps, grain/blend isolation, CSS 3D & WebGL/Three.js budgets.
 - [`references/motion-principles.md`](references/motion-principles.md) — GPU-safe properties, easing/duration table, `prefers-reduced-motion` baseline.
+- [`references/scroll-page-motion.md`](references/scroll-page-motion.md) — scroll-driven animations, View Transitions, popup motion, mouse/cursor interactions, CWV (LCP/INP/CLS).
 
 ## Install
 

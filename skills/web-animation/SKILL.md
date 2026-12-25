@@ -9,7 +9,7 @@ metadata:
 
 # Web Animation
 
-Load `../../references/motion-principles.md` (relative to the real `UI-UX-Design-Skills` dir) for exact curves, durations, and reduced-motion CSS.
+Load `../../references/motion-principles.md` (relative to the real `UI-UX-Design-Skills` dir) for curves, durations, and reduced-motion CSS, and `../../references/scroll-page-motion.md` for scroll reveals, popup transitions, View Transitions, cursor/mouse effects, and Core Web Vitals.
 
 ## Process
 

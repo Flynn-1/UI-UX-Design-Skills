@@ -1,11 +1,11 @@
 ---
 name: ui-ux-design-skills
-description: Designs, builds, and reviews modern web UI/UX — hero sections, footers, frontend layouts, typography, spacing, color contrast, and smooth GPU-safe animations. Use when designing or auditing websites, landing pages, hero sections, footers, frontend components, responsive layouts, or web motion.
+description: Designs, builds, and reviews modern web UI/UX — hero sections, footers, buttons, cards, forms, popups, navbars, sidebars, bottom bars, depth/shadows, blur/glow, textures, blend modes, 3D rendering, scroll/page/cursor animations, and screen optimization (CWV). Use when designing, building, or auditing websites, landing pages, frontend components, motion, or visual effects.
 license: MIT
 compatibility: Works with any Agent Skills loader; Node.js 18+ optional for scripts/.
 metadata:
   author: Flynn-1
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # UI/UX Design Skills
@@ -18,8 +18,11 @@ Umbrella router for building distinctive, accessible, fast websites and frontend
 | --- | --- |
 | Hero section (headline, CTA, media, above-the-fold) | `skills/hero-section/SKILL.md` |
 | Footer (columns, links, newsletter, legal, mobile stack) | `skills/footer-design/SKILL.md` |
-| Animations, transitions, hover/scroll motion | `skills/web-animation/SKILL.md` + `references/motion-principles.md` |
-| Full frontend layout, cards, nav, responsive UI | `skills/frontend-ui/SKILL.md` + `references/design-tokens.md` |
+| Buttons, cards, forms, autofocus, modals/popups, toasts | `skills/ui-components/SKILL.md` + `references/components-spec.md` |
+| Navbar, sidebar, bottom bar, placement, z-index, screen optimizer | `skills/navigation-layout/SKILL.md` + `references/navigation-spec.md` |
+| Shadows, depth, blur, glow, texture, blend modes, graphics, 3D/WebGL | `skills/visual-effects-3d/SKILL.md` + `references/visual-depth-3d.md` |
+| Animations, scroll reveals, popups, page transitions, cursor/mouse motion | `skills/web-animation/SKILL.md` + `references/motion-principles.md` + `references/scroll-page-motion.md` |
+| Full frontend layout, cards, typography, responsive UI | `skills/frontend-ui/SKILL.md` + `references/design-tokens.md` |
 
 ## Shared non-negotiables
 
