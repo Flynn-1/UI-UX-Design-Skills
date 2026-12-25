@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with any Agent Skills loader; Node.js 18+ optional for scripts/.
 metadata:
   author: Flynn-1
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # UI/UX Design Skills

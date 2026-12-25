@@ -1,6 +1,6 @@
 # Micro-Interactions Catalog
 
-Concrete specs for 29 signature UI micro-interactions. All honor `prefers-reduced-motion: reduce` (instant state swap or subtle fade) and animate compositor properties (`transform`, `opacity`, `clip-path`) wherever possible.
+Concrete specs for 41 signature UI micro-interactions. All honor `prefers-reduced-motion: reduce` (instant state swap or subtle fade) and animate compositor properties (`transform`, `opacity`, `clip-path`) wherever possible.
 
 | Pattern | Behavior & Implementation | Guardrail |
 | --- | --- | --- |
@@ -33,3 +33,15 @@ Concrete specs for 29 signature UI micro-interactions. All honor `prefers-reduce
 | **Scroll reveal stagger** | Children fade/rise (`translateY(16px → 0)`) staggered `40–80 ms` (≤ 4 per row) | Never stay `opacity: 0` if JS fails or reduced motion is on |
 | **OTP auto-advance** | Typing moves focus to next digit box; Backspace returns; paste fills all boxes | `inputmode="numeric"`, `autocomplete="one-time-code"` |
 | **Underline sweep** | Link underline scales left-to-right (`transform: scaleX(0 → 1)`, `transform-origin: left`) | Preserve visible resting underline or ≥ 4.5:1 link contrast |
+| **Pulse to confirm** | Single crisp scale/ring pulse (`1 → 1.06 → 1`, `240 ms`) confirms success/copy without a modal | Run once only (never infinite idle pulse); pair with text/icon change |
+| **Expand same element** | Trigger card/row morphs into detail view via `FLIP` or View Transitions (`view-transition-name`) | Preserve reading order & scroll position on collapse |
+| **Crossfade icon w/ blur** | Outgoing icon fades/scales down with tiny brief blur (`≤ 4 px`), incoming clears in (`160 ms`) | Use only on tiny `16–24 px` icons (cheap), never large surfaces |
+| **Rubberband past edge** | Soft logarithmic resistance when dragging/overscrolling past bounds, springs back on release | Respect native scroll physics; disable bounce under reduced motion |
+| **Reveal with masks** | Text/media rises into view inside an `overflow: hidden` or `clip-path: inset(...)` mask | Keep content readable if JS fails or reduced motion is enabled |
+| **Stage the focus** | Dim/recede inactive peers slightly (`opacity: 0.72` / backdrop) so the active task stands out | Keep dimmed peers readable (never drop critical controls below usable contrast) |
+| **Stagger list rows** | Rows fade/slide in with `30–60 ms` offset capped at first `8–10` visible rows | Skip stagger on fast reloads or reduced motion |
+| **Origin-aware popover** | Open from trigger's side/corner (`transform-origin` set dynamically, `scale(0.95 → 1)`) | Esc + outside click dismiss; restore focus to trigger |
+| **Masked scroll edges** | Top/bottom CSS `mask-image: linear-gradient(...)` fades clipped scroll content cleanly | No extra blur pass over scrolling lists |
+| **Tactile buttons** | Instant crisp press dip (`scale(0.97)` + subtle inner shade, `80–120 ms`), fast release | Keep hit area `≥ 44 px` and focus ring visible |
+| **Live cursor** | Show peer cursors with smooth interpolation (`translate3d` + short name pill) in collab apps | Throttle broadcasts; hide stale cursors after timeout; `pointer-events: none` |
+| **Freeze peer** | On hover/focus of one card or row, gently pause/recede sibling previews so focus stays calm | Restore siblings on leave; never lock user scrolling |

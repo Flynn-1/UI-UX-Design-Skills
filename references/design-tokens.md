@@ -35,3 +35,17 @@ Keep prose line width at `55–70 ch` (`max-width: 65ch`). Use `font-variant-num
 - Mobile: `< 640 px` (single column, stacked CTAs/footer)
 - Tablet: `640–1023 px` (2-column grids)
 - Desktop: `≥ 1024 px` (`max-width: 1200–1280 px` container, side-padding `24–32 px`)
+
+## UX laws & optical craft
+
+| Principle | Rule |
+| --- | --- |
+| **Fitts's law** | Make frequent targets large and close to pointer/thumb (`≥ 44×44 px` touch). |
+| **Hick's law** | Fewer choices = faster decisions; group options and highlight 1 primary path. |
+| **Doherty threshold** | Keep UI response under **`400 ms`** (or show immediate skeleton/optimistic state). |
+| **Tabular numbers** | `font-variant-numeric: tabular-nums` so counters, prices, and timers never jitter. |
+| **Optical centering** | Nudge play triangles/icons `1–2 px` optically rather than trusting raw bounding-box math. |
+| **Concentric radius** | `inner-radius = max(0, outer-radius − padding)` for nested rounded surfaces. |
+| **Alpha borders** | Hairline translucent borders (`rgba(0,0,0,0.08)` light / `rgba(255,255,255,0.12)` dark) blend cleanly over any surface. |
+| **Layered shadows** | Stack tight contact shadow + soft ambient shadow for natural depth (not one heavy blur). |
+| **Balanced headlines** | Use `text-wrap: balance` on short headings (`≤ 3` lines) and `text-wrap: pretty` on body copy to avoid lonely orphans. |

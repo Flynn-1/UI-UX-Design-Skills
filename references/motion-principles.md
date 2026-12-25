@@ -16,10 +16,19 @@ Animate **only** properties the browser compositor handles without layout/paint 
 | Interaction | Duration | Curve |
 | --- | --- | --- |
 | Hover / press feedback | `120–180 ms` | `cubic-bezier(0.2, 0, 0, 1)` |
-| Popover / dropdown / tooltip | `160–220 ms` | `cubic-bezier(0.22, 1, 0.36, 1)` |
-| Modal / drawer / sheet | `240–320 ms` | `cubic-bezier(0.22, 1, 0.36, 1)` |
+| Popover / dropdown / tooltip | `160–250 ms` (max `250 ms`) | Strong ease-out `cubic-bezier(0.22, 1, 0.36, 1)`; start at `scale(0.95)`, **never `0`** |
+| Modal / drawer / sheet | `240–320 ms` | Strong ease-out `cubic-bezier(0.22, 1, 0.36, 1)` |
+| On-screen move / reposition | `200–320 ms` | Ease-in-out `cubic-bezier(0.4, 0, 0.2, 1)` |
 | Hero entrance / reveal | `400–600 ms` | `cubic-bezier(0.16, 1, 0.3, 1)` (stagger `40–80 ms`, ≤ 4 elements) |
-| Exit transition | ~75% of enter | slightly faster, no bounce |
+| Exit transition | **Shorter** (~65–75% of enter) | Fast out, never lingers or bounces |
+
+## Classic animation craft (use lightly on expressive moments)
+
+- **Squash & stretch:** tiny volume-preserving flex (`scaleX`/`scaleY` ±5–15%) on playful toggles or drops.
+- **Anticipation:** brief micro-windup (`1–2 px` or `0.97` dip) before a major launch/action.
+- **Follow through:** secondary element (icon/label/shadow) settles `20–50 ms` after its container.
+- **Move in arcs:** slight curved path (`offset-path` or combined X/Y easing) instead of robotic straight lines when dragging/flying objects.
+- **No bounce on everyday UI:** reserve overshoot/spring bounce for rare celebratory moments — never dropdowns, tables, or settings.
 
 ## Reduced motion (mandatory)
 

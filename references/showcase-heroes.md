@@ -1,6 +1,6 @@
 # Showcase Hero Effects Catalog
 
-9 high-impact, signature hero concepts. Use **at most 1 signature effect per page**, keep real text readable in HTML (`>= 4.5:1`), cap WebGL/canvas DPR at `2`, and always provide a static fallback for reduced motion or low-power devices.
+19 high-impact, signature hero concepts. Use **at most 1 signature effect per page**, keep real text readable in HTML (`>= 4.5:1`), cap WebGL/canvas DPR at `2`, and always provide a static fallback for reduced motion or low-power devices.
 
 | Effect | Concept & Stack | Budget / Accessibility |
 | --- | --- | --- |
@@ -13,3 +13,13 @@
 | **Gravity headline** | Words/glyphs drop with subtle physics/spring settle once on entry | Pure CSS/light JS; instant readable headline under reduced motion |
 | **Split-flap headline** | Mechanical airport-board character flip cycling short keywords | Announce final static text cleanly (`aria-label`); stop loop after 1–2 cycles |
 | **Dither explosion** | Retro ordered-dither/pixel particles scatter & resolve into product visual | Offscreen canvas + capped DPR (`≤ 2`); crisp static image fallback |
+| **Orbit ring** | Elements/badges slowly orbit a focal center (CSS `offset-path` or `transform`) | Pause on hover/focus and off-screen; static ring under reduced motion |
+| **Pixel melt** | Canvas/shader drip or halftone melt reveals image beneath on transition/hover | Static crisp image fallback; never distort body copy |
+| **Blow away** | Scroll/click sweeps card or dust layers outward smoothly (`transform` + `opacity`) | Single reversible interaction; no scroll hijacking |
+| **Pulse zoom** | Gentle rhythmic focal scale (`1 → 1.03 → 1`) drawing eye to hero preview once | Run once or calm slow loop; disabled under reduced motion |
+| **Day dial** | Interactive radial sun/time dial shifts hero sky, lighting, and UI theme (`color-scheme`) | Keyboard-operable slider; defaults to user's OS/local time |
+| **Predict keys** | Command-bar/shortcut hero animates ghosted autocomplete keystrokes | Real interactive demo or static example; `aria-hidden` on fake typing |
+| **Word punch** | Key headline word scales/swaps briskly (`transform`/`clip-path`) on rhythm | Keep full readable `<h1>` in DOM; pause after 1–2 cycles |
+| **Neon trace** | Thin SVG stroke sweeps around a focal contour (`stroke-dashoffset`) once | One accent only; crisp static border fallback |
+| **Time slice** | Vertical/radial slices reveal frames of a product evolution on scroll or pointer | Explicit aspect ratio; keyboard slider option |
+| **Ghost trail** | Cursor/moving object leaves brief fading `opacity` echoes (`3–5` pooled nodes) | Pool fixed nodes (no DOM spam); `@media (hover: hover)` only |
