@@ -49,3 +49,12 @@ Keep prose line width at `55–70 ch` (`max-width: 65ch`). Use `font-variant-num
 | **Alpha borders** | Hairline translucent borders (`rgba(0,0,0,0.08)` light / `rgba(255,255,255,0.12)` dark) blend cleanly over any surface. |
 | **Layered shadows** | Stack tight contact shadow + soft ambient shadow for natural depth (not one heavy blur). |
 | **Balanced headlines** | Use `text-wrap: balance` on short headings (`≤ 3` lines) and `text-wrap: pretty` on body copy to avoid lonely orphans. |
+| **Fewer alignment lines** | Snap elements to 2–3 shared vertical/horizontal axes — scattered offsets create visual noise. |
+| **All shades the same hue** | Build neutral and accent ramps from a consistent hue (subtle chroma tint) so greys never clash. |
+| **Eased gradients** | Add intermediate color stops (eased curve) instead of linear 2-stop fades to avoid hard bands. |
+| **Slashed zeros in code** | Use `font-variant-numeric: slashed-zero` (or coding fonts with slashed zeros) so `0` and `O` never collide. |
+| **Highlights stick out** | Keep surrounding UI quiet so the 1–2 real highlights carry unmistakable contrast. |
+| **Use my design system** | Reuse the project's existing tokens, spacing, and components before inventing new ones. |
+| **No thin small text** | Avoid font weights `< 400` below `16 px` — thin strokes break up on non-retina screens. |
+| **Tint shadows on color** | On colored surfaces, tint shadows with a darker shade of that hue instead of muddy neutral grey. |
+| **Hang the quote marks** | Pull opening quote marks into the margin (`hanging-punctuation: first` or slight negative `text-indent`) so body edges stay flush. |

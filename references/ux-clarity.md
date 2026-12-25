@@ -1,6 +1,6 @@
 # UX Clarity & Conversion Patterns
 
-10 practical patterns that remove user friction, prevent errors, and build trust.
+11 practical patterns that remove user friction, prevent errors, and build trust.
 
 | Pattern | Rule & Implementation | Anti-pattern |
 | --- | --- | --- |
@@ -14,3 +14,4 @@
 | **Address autocomplete** | Use structured Places/postal lookup with proper `autocomplete` tokens (`street-address`, `postal-code`) | Blocking manual entry when autocomplete misses a rural address |
 | **Smart defaults** | Pre-fill safe, common choices (user's locale/timezone, last-used filter) clearly shown and editable | Blank forms asking the user to re-pick obvious values every time |
 | **Recently viewed** | Surface a compact horizontal strip of recent items/docs stored locally or per-account | Forcing users to dig through deep menus for items just opened |
+| **Urgency in words** | Communicate real deadlines or limited stock plainly in copy ("Ends Friday") | Fake countdowns, pulsing red banners, or dark-pattern scarcity |

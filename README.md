@@ -18,7 +18,7 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 | [`web-animation`](skills/web-animation/SKILL.md) | Composite-only 60 fps motion, scroll reveals, popups, View Transitions, cursor effects |
 | [`micro-interactions`](skills/micro-interactions/SKILL.md) | 41 signature micro-interactions (dark mode wipe, odometer, drag, pulse confirm, tactile, live cursor, etc.) |
 | [`perceived-perf`](skills/perceived-perf/SKILL.md) | 11 instant-feel patterns (skeleton handoff, prefetch, optimistic UI, no white flash, retry) |
-| [`ux-clarity`](skills/ux-clarity/SKILL.md) | 10 usability/conversion rules (1 CTA, upfront price, inline validation, forgiving search) |
+| [`ux-clarity`](skills/ux-clarity/SKILL.md) | 11 usability/conversion rules (1 CTA, upfront price, validation, forgiving search, urgency in words) |
 | [`showcase-heroes`](skills/showcase-heroes/SKILL.md) | 19 flagship hero concepts (exploded view, before/after, orbit ring, pixel melt, day dial, ghost trail, etc.) |
 | [`frontend-ui`](skills/frontend-ui/SKILL.md) | Layout grids, fluid type, tokens, states, dark mode, anti-slop checks |
 
@@ -33,7 +33,7 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 - [`references/scroll-page-motion.md`](references/scroll-page-motion.md) — scroll-driven animations, View Transitions, popup motion, mouse/cursor interactions, CWV (LCP/INP/CLS).
 - [`references/micro-interactions.md`](references/micro-interactions.md) — 41 micro-interaction specs and reduced-motion guardrails.
 - [`references/perceived-perf.md`](references/perceived-perf.md) — 11 perceived-performance and reliability patterns.
-- [`references/ux-clarity.md`](references/ux-clarity.md) — 10 clarity and conversion rules.
+- [`references/ux-clarity.md`](references/ux-clarity.md) — 11 clarity and conversion rules.
 - [`references/showcase-heroes.md`](references/showcase-heroes.md) — 19 showcase hero concepts with DPR and fallback budgets.
 
 ## Install

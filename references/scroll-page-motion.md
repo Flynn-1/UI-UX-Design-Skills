@@ -23,3 +23,4 @@ Rules for scroll-driven effects, smooth page transitions, popup animations, mous
 - **LCP (`≤ 2.5 s`):** preload hero image (`fetchpriority="high"`), no `loading="lazy"` above the fold, avoid blocking fonts (`font-display: swap`).
 - **INP (`≤ 200 ms`):** keep click handlers light, avoid long synchronous tasks on main thread, use `content-visibility: auto` on long off-screen sections.
 - **CLS (`≤ 0.1`):** explicit `width`/`height` or `aspect-ratio` on all images/videos/iframes; reserve space for dynamic banners/skeletons.
+- **Meta tags + preview image:** always ship `<title>`, meta description, Open Graph (`og:title`, `og:description`, `og:image` `1200×630`), and `twitter:card` so shared links render cleanly.

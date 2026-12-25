@@ -49,4 +49,6 @@ Always gate non-essential motion:
 
 - No permanent `will-change` on dozens of elements.
 - No bouncing/pulsing CTA buttons or distracting idle loops.
+- **24 fps or more:** target `60 fps`; never ship choppy motion, canvas, video, or animations below `24 fps`.
+- **Fade overlaps as a group:** animate `opacity` on the parent container (not each overlapping child) so seams don't double-blend through each other.
 - Keep animations interruptible; avoid locking scroll or delaying first paint behind intros.

@@ -5,7 +5,8 @@ Concrete rules for buttons, cards, forms, popups/modals, and autofocus.
 ## Buttons
 - **Hierarchy:** 1 primary (filled, ≥ 4.5:1 text contrast), optional secondary (outline/tonal), quiet tertiary (ghost/text).
 - **Sizes:** compact `36 px` (desktop pointer only), default `44 px` touch-safe min, large `48–52 px` hero CTA. Horizontal padding ≥ `16–20 px`.
-- **States:** default, `:hover`, `:active` (`transform: scale(0.98)`), `:focus-visible` (3:1 ring), `disabled` (`aria-disabled` or attribute), loading (preserve width to prevent layout shift).
+- **States:** default, `:hover`, `:active` (`transform: scale(0.98)`), `:focus-visible` (3:1 ring — **always keep the focus ring**), `disabled` (`aria-disabled` or attribute), loading (preserve width to prevent layout shift).
+- **One line:** keep button labels short with `white-space: nowrap` so CTAs never wrap awkwardly onto two lines.
 - **Copy:** verb-first ("Save changes", not "Submit").
 
 ## Cards

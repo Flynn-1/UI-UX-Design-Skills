@@ -23,5 +23,5 @@ Define one predictable scale so popups never fight navbars:
 
 ## Screen optimizer (responsive + stability)
 - Use fluid grids (`grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))`) and container queries (`@container`) for reusable components.
-- Keep `min-width: 0` on flex/grid children to prevent overflow at `320 px`.
-- Respect safe areas (`viewport-fit=cover` + `env(safe-area-inset-*)`) and use `100dvh` instead of `100vh` on mobile.
+- Keep `min-width: 0` on flex/grid children so **nothing scrolls sideways** at `320 px` (`overflow-x: clip` only as a last resort, never hiding real layout bugs).
+- Respect safe areas (`viewport-fit=cover` + `env(safe-area-inset-*)`); use **`100svh`** for full-screen heroes (no jump as mobile URL bars collapse) and `100dvh` when tracking dynamic bars.
