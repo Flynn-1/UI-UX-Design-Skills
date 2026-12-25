@@ -1,6 +1,6 @@
 # UI/UX Design Skills
 
-Modular, `agentskills.io`-compliant skills (`v1.6.0`) for designing, building, and reviewing **websites, hero sections, footers, frontend UI, components, depth/3D effects, and 60 fps web animations** — without generic AI templates.
+Modular agent skills (`v1.6.0`) for designing, building, and reviewing **websites, hero sections, footers, frontend UI, components, depth/3D effects, and 60 fps web animations** — without generic AI templates.
 
 Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo Code, Kilo Code, OpenCode, Gemini CLI, and any `SKILL.md`-compatible agent.
 
@@ -41,7 +41,7 @@ Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo C
 ```text
 UI-UX-Design-Skills/
 ├── SKILL.md                  # Umbrella router (ui-ux-design-skills v1.6.0)
-├── skills/                   # 12 standalone agentskills.io subskills
+├── skills/                   # 12 standalone subskills
 ├── references/               # 11 on-demand spec & pattern catalogs
 ├── scripts/                  # check-refs.mjs & contrast.mjs (+ unit tests)
 └── evals/                    # 12 evaluation prompts (one per subskill)
@@ -74,7 +74,7 @@ node scripts/contrast.mjs --fg "#111827" --bg "#ffffff"
 ## Tools & evals
 
 - `scripts/contrast.mjs` — zero-dependency WCAG contrast checker for any hex color pair.
-- `scripts/check-refs.mjs` — validates paths, `agentskills.io` frontmatter, and `evals/cases.json`.
+- `scripts/check-refs.mjs` — validates paths, `SKILL.md` frontmatter, and `evals/cases.json`.
 - `evals/cases.json` — 12 evaluation prompts (one per subskill).
 
 ## Developer
