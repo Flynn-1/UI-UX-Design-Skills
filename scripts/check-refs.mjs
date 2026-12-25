@@ -70,7 +70,7 @@ for (const file of subskills) {
   if (bare.length) problems.push(`${rel}: use ../../ relative path instead of "${bare[0][1]}"`);
 }
 
-const optional = ['AGENTS.md', 'README.md', 'GEMINI.md', '.cursorrules'].map((r) => path.join(root, r));
+const optional = ['AGENTS.md', 'README.md', 'GEMINI.md', '.cursorrules', 'evals/README.md'].map((r) => path.join(root, r));
 const present = await Promise.all(optional.map(exists));
 const refsDir = path.join(root, 'references');
 const refs = (await exists(refsDir))
@@ -80,13 +80,29 @@ const refs = (await exists(refsDir))
 for (const src of [rootSkill, ...optional.filter((_, i) => present[i]), ...refs, ...subskills]) {
   const rel = path.relative(root, src);
   const text = await readFile(src, 'utf8');
-  for (const m of text.matchAll(/`((?:\.\.\/\.\.\/)?(?:references|skills|scripts)\/[^`\s]+)`/g)) {
+  for (const m of text.matchAll(/`((?:\.\.\/\.\.\/)?(?:references|skills|scripts|evals)\/[^`\s]+)`/g)) {
     const p = m[1];
     if (/[<*…]/.test(p)) continue;
     pathCount += 1;
     const base = p.startsWith('../../') ? path.dirname(src) : root;
     if (!(await exists(path.join(base, p)))) {
       problems.push(`${rel}: missing path ${p}`);
+    }
+  }
+}
+
+const casesPath = path.join(root, 'evals/cases.json');
+if (await exists(casesPath)) {
+  const data = JSON.parse(await readFile(casesPath, 'utf8'));
+  const seen = new Set();
+  for (const c of data.cases ?? []) {
+    if (!c.id || seen.has(c.id)) problems.push(`evals/cases.json: duplicate or missing id "${c.id}"`);
+    seen.add(c.id);
+    if (!c.prompt || !Array.isArray(c.expect) || !c.expect.length || !Array.isArray(c.avoid) || !c.avoid.length) {
+      problems.push(`evals/cases.json (${c.id}): prompt, expect[], and avoid[] must be non-empty`);
+    }
+    if (c.skill && !(await exists(path.join(root, 'skills', c.skill, 'SKILL.md')))) {
+      problems.push(`evals/cases.json (${c.id}): unknown skill "${c.skill}"`);
     }
   }
 }

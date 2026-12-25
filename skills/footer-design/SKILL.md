@@ -9,7 +9,7 @@ metadata:
 
 # Footer Design
 
-A great footer finishes the page cleanly and helps visitors find secondary destinations without clutter.
+A great footer finishes the page cleanly and helps visitors find secondary destinations without clutter. Baseline contrast/spacing tokens live in `../../references/design-tokens.md`.
 
 ## Structure
 

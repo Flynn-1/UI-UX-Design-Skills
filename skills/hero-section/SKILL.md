@@ -9,7 +9,7 @@ metadata:
 
 # Hero Section
 
-Build above-the-fold heroes that explain the value in under 5 seconds and drive one clear action.
+Build above-the-fold heroes that explain the value in under 5 seconds and drive one clear action. Baseline contrast/type tokens live in `../../references/design-tokens.md`.
 
 ## Structure (top to bottom)
 

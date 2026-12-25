@@ -22,3 +22,5 @@ jobs:
         run: node --test scripts/*.test.mjs
       - name: Paths and frontmatter spec
         run: node scripts/check-refs.mjs
+      - name: Contrast script smoke test
+        run: node scripts/contrast.mjs --fg "#111827" --bg "#ffffff"

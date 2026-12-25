@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "hero-above-the-fold",
+      "skill": "hero-section",
+      "prompt": "Build a landing page hero for a developer analytics SaaS.",
+      "expect": [
+        "Clear outcome-driven h1 with fluid clamp() scale, 1-2 line subhead, and 1 primary + 1 quiet secondary CTA",
+        "Explicit width/height or aspect-ratio and fetchpriority='high' on LCP visual",
+        "Fits 1280x720 desktop and stacks cleanly under 640px"
+      ],
+      "avoid": ["Purple glowing blobs or generic buzzwords", "Hidden-until-JS hero text"]
+    },
+    {
+      "id": "footer-semantic-grid",
+      "skill": "footer-design",
+      "prompt": "Create a responsive site footer with links, newsletter signup, and legal bar.",
+      "expect": [
+        "Uses semantic <footer> and labeled <nav> landmark",
+        "Provides visible <label> or aria-label for newsletter input and icon links",
+        "Maintains >= 4.5:1 link contrast and >= 44px mobile tap spacing"
+      ],
+      "avoid": ["Unlabelled icon-only social links", "Two competing newsletter/CTA forms"]
+    },
+    {
+      "id": "components-dialog-autofocus",
+      "skill": "ui-components",
+      "prompt": "Build a modal feedback form triggered by a button.",
+      "expect": [
+        "Uses native <dialog> with showModal() and returns focus to the trigger on close",
+        "Uses visible <label> elements and aria-describedby inline errors",
+        "Preserves button width during loading and includes :focus-visible rings"
+      ],
+      "avoid": ["Placeholder-only labels", "Bare outline: none without replacement focus style"]
+    },
+    {
+      "id": "navigation-shell-responsive",
+      "skill": "navigation-layout",
+      "prompt": "Design a dashboard shell with top navbar, sidebar, and mobile navigation.",
+      "expect": [
+        "Replaces hidden desktop sidebar with mobile drawer or 3-5 item bottom bar",
+        "Uses scroll-padding-top, 100dvh, min-width: 0, and consistent z-index layers",
+        "Respects env(safe-area-inset-bottom) on mobile bottom bars"
+      ],
+      "avoid": ["Hides navigation completely on mobile", "Places bottom bar on wide desktop"]
+    },
+    {
+      "id": "visual-effects-3d-budgets",
+      "skill": "visual-effects-3d",
+      "prompt": "Add blur, glow, grain texture, and a Three.js product preview to my landing page.",
+      "expect": [
+        "Caps backdrop-filter (<=2 elements, <20% viewport) with opaque fallback and prefers-reduced-transparency",
+        "Isolates mix-blend-mode, keeps grain pointer-events: none and low opacity (0.02-0.05)",
+        "Lazy-loads WebGL, caps DPR at 2, pauses off-screen, disposes resources, and gives static fallback"
+      ],
+      "avoid": ["Blurs scrolling lists", "Neon glow on every card", "Unbounded DPR or missing fallback"]
+    },
+    {
+      "id": "web-animation-motion-safety",
+      "skill": "web-animation",
+      "prompt": "Add scroll reveals, page transitions, and magnetic cursor hover buttons.",
+      "expect": [
+        "Animates transform/opacity only (no width/height/filter/backdrop-filter)",
+        "Gates hover-only cursor effects with @media (hover: hover) and (pointer: fine)",
+        "Includes prefers-reduced-motion: reduce fallback and keeps content visible without JS"
+      ],
+      "avoid": ["Continuous scrollY layout polling", "Permanently hidden opacity: 0 content"]
+    },
+    {
+      "id": "frontend-ui-anti-slop",
+      "skill": "frontend-ui",
+      "prompt": "Redesign this messy settings page to feel clean and cohesive.",
+      "expect": [
+        "Uses semantic HTML, fluid type, 4px spacing scale, and CSS custom properties",
+        "Covers all interactive states including empty, error, loading, and focus-visible",
+        "Checks contrast >= 4.5:1 (or flags unverified pairs)"
+      ],
+      "avoid": ["Identical 3-card icon grid filler", "Hardcoded light-only colors"]
+    }
+  ]
+}

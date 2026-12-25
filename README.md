@@ -1,6 +1,6 @@
 # UI/UX Design Skills
 
-Modular, `agentskills.io`-compliant skills for designing, building, and reviewing **websites, hero sections, footers, frontend UI, and 60 fps web animations** — without generic AI templates.
+Modular,compliant skills for designing, building, and reviewing **websites, hero sections, footers, frontend UI, and 60 fps web animations** — without generic AI templates.
 
 Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, Cline, Roo Code, Kilo Code, OpenCode, Gemini CLI, and any `SKILL.md`-compatible agent.
 
@@ -46,7 +46,14 @@ For Claude Code, Antigravity, or Copilot, use `~/.claude/skills/`, `~/.gemini/co
 ```bash
 node --test scripts/*.test.mjs
 node scripts/check-refs.mjs
+node scripts/contrast.mjs --fg "#111827" --bg "#ffffff"
 ```
+
+## Tools & evals
+
+- `scripts/contrast.mjs` — zero-dependency WCAG contrast checker for any hex color pair.
+- `scripts/check-refs.mjs` — validates paths, `agentskills.io` frontmatter, and `evals/cases.json`.
+- `evals/cases.json` — 7 evaluation prompts (one per subskill).
 
 ## Developer
 

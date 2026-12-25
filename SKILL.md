@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with any Agent Skills loader; Node.js 18+ optional for scripts/.
 metadata:
   author: Flynn-1
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # UI/UX Design Skills
@@ -35,7 +35,7 @@ Umbrella router for building distinctive, accessible, fast websites and frontend
 
 ## Verification before finishing
 
-- Contrast meets 4.5:1 in all color modes; focus rings visible via Tab.
+- Contrast meets 4.5:1 in all color modes (check pairs with `scripts/contrast.mjs --fg "#..." --bg "#..."`); focus rings visible via Tab.
 - Layout checked at mobile (~375 px), tablet (~768 px), and desktop (~1280+ px).
 - No console errors, broken links, or layout shift (CLS) from unsized media.
 - Report anything not visually rendered in a browser as **Unverified**.
